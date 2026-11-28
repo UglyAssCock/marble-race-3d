@@ -1,0 +1,12 @@
+{
+  "appId": "com.marblerace3d.app",
+  "appName": "Marble Race 3D",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#140e0a"
+  }
+}
